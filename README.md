@@ -56,7 +56,7 @@ Triage → Enrich → Decide (true / false positive) → Document → Contain or
 
 ---
 
-## 🚀 Featured Projects
+## 👨🏻‍💻 Featured Projects
 
 ### 1️⃣ AWS Cloud Security Monitoring & Incident Investigation
 **CloudTrail + VPC Flow Logs + CloudWatch → Splunk → VirusTotal / AbuseIPDB → Jira → NACL containment**
