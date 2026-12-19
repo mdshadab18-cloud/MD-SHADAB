@@ -34,7 +34,7 @@ I learn by building. Every project below runs on a real SIEM with real logs, and
 
 | | |
 |---|---|
-| 🛡️ **Detections built in Splunk (SPL)** | 7 AWS detections, plus Windows and Linux authentication and PowerShell investigations |
+| 🛡️ **Detections built in Splunk (SPL)** | AWS detections, plus Windows and Linux authentication and PowerShell investigations |
 | 🌐 **Network events analyzed** | 4,500+ VPC Flow Log records in one scanning investigation |
 | 🎫 **Incidents documented in Jira** | Real tickets with evidence, IOCs and response notes |
 | 🤖 **SOAR automation** | Splunk → Shuffle → AbuseIPDB / VirusTotal → Jira, fully automated |
@@ -42,7 +42,7 @@ I learn by building. Every project below runs on a real SIEM with real logs, and
 
 ---
 
-## 🔄 How I Work an Alert
+## 🔄 How I Work on Alert
 
 ```
 Triage → Enrich → Decide (true / false positive) → Document → Contain or Escalate
@@ -69,8 +69,7 @@ I built a SIEM pipeline on AWS and ran real attack-style activity against my own
 
 **Stack:** AWS CloudTrail · VPC Flow Logs · CloudWatch · Splunk · SPL · VirusTotal · AbuseIPDB · Jira · AWS CLI
 
-👉 [View the project](https://github.com/mdshadab18-cloud/REPLACE-WITH-AWS-REPO-NAME)
-
+👉 [View the project](https://github.com/mdshadab18-cloud/Enterprise-SOC-Lab-Using-Active-Directory-Splunk-and-Kali-Linux.git))
 ---
 
 ### 2️⃣ Phishing Investigation + SOAR Automation
@@ -85,7 +84,7 @@ I investigated phishing emails by hand (headers, SPF/DKIM/DMARC, URLs, IPs, hash
 
 **Stack:** Splunk · Shuffle SOAR · Python · REST APIs / JSON · AbuseIPDB · VirusTotal · Jira
 
-👉 [View the project](https://github.com/mdshadab18-cloud/REPLACE-WITH-SOAR-REPO-NAME)
+👉 [View the project](https://github.com/mdshadab18-cloud/Automated-Phishing-Investigation-SOAR.git))
 
 ---
 
@@ -100,7 +99,7 @@ I built a small enterprise environment and used it to practice endpoint and iden
 
 **Stack:** Splunk · Sysmon · Active Directory · Windows Server · Linux · Kali Linux · AWS EC2
 
-👉 [View the project](https://github.com/mdshadab18-cloud/REPLACE-WITH-SOC-LAB-REPO-NAME)
+👉 [View the project](https://github.com/mdshadab18-cloud/AWS-cloud-security-Monitoring-and-incident-investigation.git))
 
 ---
 
