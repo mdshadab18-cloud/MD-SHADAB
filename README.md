@@ -69,7 +69,8 @@ I built a SIEM pipeline on AWS and ran real attack-style activity against my own
 
 **Stack:** AWS CloudTrail · VPC Flow Logs · CloudWatch · Splunk · SPL · VirusTotal · AbuseIPDB · Jira · AWS CLI
 
-👉 [view this project](https://github.com/mdshadab18-cloud/AWS-cloud-security-Monitoring-and-incident-investigation.git)
+👉 [View this project](https://github.com/mdshadab18-cloud/AWS-cloud-security-Monitoring-and-incident-investigation.git)
+
 ---
 
 ### 2️⃣ Phishing Investigation + SOAR Automation
