@@ -69,7 +69,7 @@ I built a SIEM pipeline on AWS and ran real attack-style activity against my own
 
 **Stack:** AWS CloudTrail · VPC Flow Logs · CloudWatch · Splunk · SPL · VirusTotal · AbuseIPDB · Jira · AWS CLI
 
-👉 [View the project](https://github.com/mdshadab18-cloud/Enterprise-SOC-Lab-Using-Active-Directory-Splunk-and-Kali-Linux.git))
+👉 [view this project](https://github.com/mdshadab18-cloud/AWS-cloud-security-Monitoring-and-incident-investigation.git)
 ---
 
 ### 2️⃣ Phishing Investigation + SOAR Automation
@@ -99,7 +99,7 @@ I built a small enterprise environment and used it to practice endpoint and iden
 
 **Stack:** Splunk · Sysmon · Active Directory · Windows Server · Linux · Kali Linux · AWS EC2
 
-👉 [View the project](https://github.com/mdshadab18-cloud/AWS-cloud-security-Monitoring-and-incident-investigation.git))
+👉 [View the project](https://github.com/mdshadab18-cloud/Enterprise-SOC-Lab-Using-Active-Directory-Splunk-and-Kali-Linux.git)
 
 ---
 
